@@ -1,0 +1,30 @@
+.main {
+  margin-top: 300px;
+}
+
+.logo-img {
+  display: block;
+  width: 300px;
+  margin: auto;
+  margin-bottom: 20px;
+}
+
+.search-input {
+  display: block;
+  width: 500px;
+  margin: 30px auto;
+  padding: 20px 30px;
+  border: 1px solid gray;
+  border-radius: 30px;
+}
+
+.btn {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  border: 1px solid #f8f9fa;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 15px;
+}

@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+}
+
+.red {
+  background: #c71226;
+  height: 100px;
+  /* Challenge:
+    Add 100px of margin on the bottom of the red box. */
+
+  /* margin-top: 10px;
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-bottom: 100px; */
+}
+
+.blue {
+  background: #0d1b88;
+  height: 100px;
+  /* challenge: Create the flag of The Gambia. But only by applying styles to the
+    blue box.; */
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.green {
+  background: #397327;
+  height: 100px;
+}

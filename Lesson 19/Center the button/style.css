@@ -1,0 +1,32 @@
+.main {
+  margin-top: 300px;
+}
+
+.logo-img {
+  display: block;
+  width: 300px;
+  margin-bottom: 20px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.search-input {
+  display: block;
+  width: 400px;
+  height: 30px;
+  margin-left: auto;
+  margin-right: auto;
+
+  line-height: 24px;
+  padding: 10px 30px;
+  border: 1px solid #9e9fa1;
+  border-radius: 30px;
+}
+
+/* Challenge:
+Center the button and add some space above it  */
+
+.btn {
+  display: block;
+  margin: 30px auto;
+}

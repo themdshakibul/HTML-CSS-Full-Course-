@@ -1,0 +1,38 @@
+.main {
+  margin-top: 100px;
+}
+
+/* Challenge - part -2: 
+Replace the element selectors width class selectors */
+
+.logo-img {
+  display: block;
+  width: 400px;
+}
+
+.search-input {
+  display: block;
+  width: 300px;
+  /* width: 100;
+  height: 30px;
+  border: 1px solid gray;
+  border-radius: 10px;
+  margin-top: 40px; */
+}
+
+/* button {
+  margin: 10px;
+  padding: 10px 30px;
+  background-color: aqua;
+  color: gray;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+} */
+
+/* button:hover {
+  background: rgb(0, 0, 0, 0.3s);
+  background-color: rgb(29, 187, 187);
+  color: white;
+} */

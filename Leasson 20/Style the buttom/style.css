@@ -1,0 +1,44 @@
+.main {
+  margin-top: 300px;
+}
+
+.logo-img {
+  display: block;
+  width: 300px;
+  margin-bottom: 20px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.search-input {
+  display: block;
+  width: 400px;
+  height: 30px;
+  margin-left: auto;
+  margin-right: auto;
+
+  line-height: 24px;
+  padding: 10px 30px;
+  border: 1px solid #9e9fa1;
+  border-radius: 24px;
+}
+
+.btn {
+  display: block;
+  margin: 30px auto;
+  background: #dfe1e5;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 15px;
+
+  /* 
+    Challenge:
+    Style the button according to the provide design.
+    Hint: Use padding, font-size, border-radius, border and     background. 
+
+    Ps: 
+    The real background is #f8f9fa but it is failing our contrast   check. 
+    So here's the background color we will use: #dfe1e5 */
+}

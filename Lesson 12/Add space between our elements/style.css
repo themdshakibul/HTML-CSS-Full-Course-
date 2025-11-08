@@ -1,0 +1,22 @@
+/* Challeenge: 
+Add some Space between the logo 
+and the search field.
+
+
+what are the two different ways 
+we can do this width margins? */
+
+.main {
+  margin-top: 100px;
+}
+
+.logo-img {
+  display: block;
+  width: 300px;
+  margin-bottom: 20px;
+}
+
+.search-input {
+  display: block;
+  width: 400px;
+}

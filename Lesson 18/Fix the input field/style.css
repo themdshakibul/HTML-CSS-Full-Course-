@@ -1,0 +1,27 @@
+.main {
+  margin-top: 300px;
+}
+
+.logo-img {
+  display: block;
+  width: 300px;
+  margin-bottom: 20px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.search-input {
+  display: block;
+  width: 400px;
+  height: 30px;
+  margin-left: auto;
+  margin-right: auto;
+
+  /* Challenge:
+  Design the search field according to the spac */
+
+  line-height: 24px;
+  padding: 10px 30px;
+  border: 1px solid #9e9fa1;
+  border-radius: 30px;
+}
